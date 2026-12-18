@@ -2,10 +2,10 @@
 
 class Program
 {
+    List<string> seznam = new List<string>();
+    string darek;
     public void NacteniDarku()
     {
-        List<string> seznam = new List<string>();
-        string darek;
         Console.WriteLine("Zadej, co Ježíšek nadělí (ukončíš prázdným řádkem):");
         do
         {
@@ -14,11 +14,19 @@ class Program
             {
                 seznam.Add(darek);
             }
-        } 
-        while (!string.IsNullOrWhiteSpace(darek));
+        } while (!string.IsNullOrWhiteSpace(darek));
     }
-    
-    static void Main(string[] args)
+        public void VypisDarku()
+        {
+            Console.WriteLine("\nSeznam dárků:");
+            for (int i = 0; i < seznam.Count; i++)
+            {
+                Console.WriteLine((i + 1) + " - " + seznam[i]);
+            }
+        }
+        
+
+static void Main(string[] args)
     {
         Console.WriteLine("Hello, World!");
         Console.OutputEncoding = System.Text.Encoding.UTF8;
