@@ -2,12 +2,8 @@
 
 class Program
 {
-    static void Main(string[] args)
+    public void NacteniDarku()
     {
-        Console.WriteLine("Hello, World!");
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-        Console.WriteLine("Veselé Vánoce!");
-
         List<string> seznam = new List<string>();
         string darek;
         Console.WriteLine("Zadej, co Ježíšek nadělí (ukončíš prázdným řádkem):");
@@ -20,5 +16,12 @@ class Program
             }
         } 
         while (!string.IsNullOrWhiteSpace(darek));
+    }
+    
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Hello, World!");
+        Console.OutputEncoding = System.Text.Encoding.UTF8;
+        Console.WriteLine("Veselé Vánoce!");
     }
 }
